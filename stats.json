@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T00:27:20.45324793Z",
+  "generated_at": "2026-12-21T00:32:35.718128509Z",
   "repo": "urunc-dev/urunc",
-  "overall_health": 97.75,
+  "overall_health": 98,
   "workflows": [
     {
       "name": "add-git-trailers",
@@ -1947,7 +1947,7 @@
       "total_runs": 20,
       "failed_runs": 2,
       "failure_rate": 10,
-      "avg_duration_secs": 1681.8,
+      "avg_duration_secs": 1675.5,
       "weather_history": [
         "success",
         "success",
@@ -1958,116 +1958,226 @@
         "success"
       ],
       "last_run": {
-        "id": 50417701429,
+        "id": 50559232230,
         "name": "urunc CI (nightly)",
         "status": "completed",
         "conclusion": "success",
-        "run_number": 427,
-        "created_at": "2026-12-19T00:23:47Z",
-        "updated_at": "2026-12-19T00:34:39Z",
-        "run_started_at": "2026-12-19T00:23:47Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429",
+        "run_number": 428,
+        "created_at": "2026-12-20T00:26:05Z",
+        "updated_at": "2026-12-20T00:36:03Z",
+        "run_started_at": "2026-12-20T00:26:05Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230",
         "jobs": [
-          {
-            "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
-            "conclusion": "success",
-            "duration_sec": 56,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155559867780"
-          },
           {
             "name": "Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 39,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155559868054"
+            "duration_sec": 49,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729496"
           },
           {
             "name": "Build / build (amd64, ubuntu-24.04)",
             "conclusion": "success",
-            "duration_sec": 57,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155559868091"
+            "duration_sec": 54,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729720"
+          },
+          {
+            "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
+            "conclusion": "success",
+            "duration_sec": 65,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729750"
           },
           {
             "name": "Build / build (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 50,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155559868202"
+            "duration_sec": 38,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729776"
           },
           {
             "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
             "conclusion": "success",
-            "duration_sec": 86,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289406"
-          },
-          {
-            "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
-            "conclusion": "success",
-            "duration_sec": 418,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289415"
+            "duration_sec": 90,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999405"
           },
           {
             "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
             "conclusion": "success",
-            "duration_sec": 426,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289431"
+            "duration_sec": 424,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999407"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
+            "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 265,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289501"
+            "duration_sec": 424,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999417"
           },
           {
             "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 87,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289506"
+            "duration_sec": 73,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999447"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
+            "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
             "conclusion": "success",
-            "duration_sec": 311,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289549"
-          },
-          {
-            "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
-            "conclusion": "success",
-            "duration_sec": 223,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289551"
+            "duration_sec": 249,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999476"
           },
           {
             "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
             "conclusion": "success",
-            "duration_sec": 589,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289555"
+            "duration_sec": 539,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999480"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
+            "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
             "conclusion": "success",
-            "duration_sec": 252,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289563"
-          },
-          {
-            "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
-            "conclusion": "success",
-            "duration_sec": 289,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289588"
-          },
-          {
-            "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
-            "conclusion": "success",
-            "duration_sec": 340,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289589"
+            "duration_sec": 299,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999497"
           },
           {
             "name": "E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
             "conclusion": "success",
-            "duration_sec": 191,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50417701429/job/155560289599"
+            "duration_sec": 151,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999507"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
+            "conclusion": "success",
+            "duration_sec": 214,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999515"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
+            "conclusion": "success",
+            "duration_sec": 309,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999518"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
+            "conclusion": "success",
+            "duration_sec": 268,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999524"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
+            "conclusion": "success",
+            "duration_sec": 221,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999620"
           }
         ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50559232230,
+          "name": "urunc CI (nightly)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 428,
+          "created_at": "2026-12-20T00:26:05Z",
+          "updated_at": "2026-12-20T00:36:03Z",
+          "run_started_at": "2026-12-20T00:26:05Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230",
+          "jobs": [
+            {
+              "name": "Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 49,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729496"
+            },
+            {
+              "name": "Build / build (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 54,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729720"
+            },
+            {
+              "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 65,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729750"
+            },
+            {
+              "name": "Build / build (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 38,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729776"
+            },
+            {
+              "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 90,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999405"
+            },
+            {
+              "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 424,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999407"
+            },
+            {
+              "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 424,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999417"
+            },
+            {
+              "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 73,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999447"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
+              "conclusion": "success",
+              "duration_sec": 249,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999476"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
+              "conclusion": "success",
+              "duration_sec": 539,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999480"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
+              "conclusion": "success",
+              "duration_sec": 299,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999497"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
+              "conclusion": "success",
+              "duration_sec": 151,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999507"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
+              "conclusion": "success",
+              "duration_sec": 214,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999515"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
+              "conclusion": "success",
+              "duration_sec": 309,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999518"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
+              "conclusion": "success",
+              "duration_sec": 268,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999524"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
+              "conclusion": "success",
+              "duration_sec": 221,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999620"
+            }
+          ],
+          "run_attempt": 1
+        },
         {
           "id": 50417701429,
           "name": "urunc CI (nightly)",
@@ -4177,116 +4287,6 @@
             }
           ],
           "run_attempt": 1
-        },
-        {
-          "id": 46329452633,
-          "name": "urunc CI (nightly)",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 408,
-          "created_at": "2026-11-30T00:31:54Z",
-          "updated_at": "2026-11-30T00:43:58Z",
-          "run_started_at": "2026-11-30T00:31:54Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633",
-          "jobs": [
-            {
-              "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 54,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141555645874"
-            },
-            {
-              "name": "Build / build (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 48,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141555646168"
-            },
-            {
-              "name": "Build / build (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 68,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141555646194"
-            },
-            {
-              "name": "Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 47,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141555646247"
-            },
-            {
-              "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 420,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013063"
-            },
-            {
-              "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 79,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013117"
-            },
-            {
-              "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 94,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013123"
-            },
-            {
-              "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 423,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013137"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
-              "conclusion": "success",
-              "duration_sec": 269,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013153"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
-              "conclusion": "success",
-              "duration_sec": 441,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013154"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
-              "conclusion": "success",
-              "duration_sec": 320,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013179"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
-              "conclusion": "success",
-              "duration_sec": 651,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013185"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
-              "conclusion": "success",
-              "duration_sec": 245,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013191"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
-              "conclusion": "success",
-              "duration_sec": 283,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013213"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
-              "conclusion": "success",
-              "duration_sec": 205,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013218"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
-              "conclusion": "success",
-              "duration_sec": 330,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46329452633/job/141556013236"
-            }
-          ],
-          "run_attempt": 1
         }
       ]
     },
@@ -4296,31 +4296,159 @@
       "critical": true,
       "required": false,
       "total_runs": 20,
-      "failed_runs": 2,
-      "failure_rate": 10,
-      "avg_duration_secs": 189.25,
+      "failed_runs": 1,
+      "failure_rate": 5,
+      "avg_duration_secs": 113.45,
       "weather_history": [
         "action_required",
-        "success",
-        "success",
-        "failure",
         "action_required",
-        "action_required",
-        "action_required"
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "success"
       ],
       "last_run": {
-        "id": 50373103020,
+        "id": 50689075236,
         "name": "urunc CI",
         "status": "completed",
-        "conclusion": "action_required",
-        "run_number": 3522,
-        "created_at": "2026-12-18T19:36:19Z",
-        "updated_at": "2026-12-18T19:36:19Z",
-        "run_started_at": "2026-12-18T19:36:19Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50373103020",
+        "conclusion": "success",
+        "run_number": 3528,
+        "created_at": "2026-12-20T22:32:32Z",
+        "updated_at": "2026-12-20T22:32:50Z",
+        "run_started_at": "2026-12-20T22:32:32Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689075236",
+        "jobs": [
+          {
+            "name": "check-labels",
+            "conclusion": "success",
+            "duration_sec": 13,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689075236/job/156411845708"
+          },
+          {
+            "name": "ci-on-push",
+            "conclusion": "skipped",
+            "duration_sec": 0,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689075236/job/156411930946"
+          }
+        ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50689075236,
+          "name": "urunc CI",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 3528,
+          "created_at": "2026-12-20T22:32:32Z",
+          "updated_at": "2026-12-20T22:32:50Z",
+          "run_started_at": "2026-12-20T22:32:32Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689075236",
+          "jobs": [
+            {
+              "name": "check-labels",
+              "conclusion": "success",
+              "duration_sec": 13,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689075236/job/156411845708"
+            },
+            {
+              "name": "ci-on-push",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689075236/job/156411930946"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50689074308,
+          "name": "urunc CI",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_number": 3527,
+          "created_at": "2026-12-20T22:32:32Z",
+          "updated_at": "2026-12-20T22:32:34Z",
+          "run_started_at": "2026-12-20T22:32:32Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689074308",
+          "jobs": [
+            {
+              "name": "check-labels",
+              "conclusion": "cancelled",
+              "duration_sec": 1,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689074308/job/156411839313"
+            },
+            {
+              "name": "ci-on-push",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689074308/job/156411845527"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50689073888,
+          "name": "urunc CI",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_number": 3526,
+          "created_at": "2026-12-20T22:32:32Z",
+          "updated_at": "2026-12-20T22:32:33Z",
+          "run_started_at": "2026-12-20T22:32:32Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073888",
+          "run_attempt": 1
+        },
+        {
+          "id": 50689073348,
+          "name": "urunc CI",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_number": 3525,
+          "created_at": "2026-12-20T22:32:31Z",
+          "updated_at": "2026-12-20T22:32:33Z",
+          "run_started_at": "2026-12-20T22:32:31Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073348",
+          "run_attempt": 1
+        },
+        {
+          "id": 50689073247,
+          "name": "urunc CI",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_number": 3524,
+          "created_at": "2026-12-20T22:32:31Z",
+          "updated_at": "2026-12-20T22:32:33Z",
+          "run_started_at": "2026-12-20T22:32:31Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073247",
+          "jobs": [
+            {
+              "name": "check-labels",
+              "conclusion": "cancelled",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073247/job/156411832846"
+            },
+            {
+              "name": "ci-on-push",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073247/job/156411838213"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50603878785,
+          "name": "urunc CI",
+          "status": "completed",
+          "conclusion": "action_required",
+          "run_number": 3523,
+          "created_at": "2026-12-20T08:49:03Z",
+          "updated_at": "2026-12-20T08:49:03Z",
+          "run_started_at": "2026-12-20T08:49:03Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50603878785",
+          "run_attempt": 1
+        },
         {
           "id": 50373103020,
           "name": "urunc CI",
@@ -4974,438 +5102,6 @@
           "run_started_at": "2026-12-17T20:25:57Z",
           "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50149850516",
           "run_attempt": 1
-        },
-        {
-          "id": 50149582021,
-          "name": "urunc CI",
-          "status": "completed",
-          "conclusion": "action_required",
-          "run_number": 3508,
-          "created_at": "2026-12-17T20:24:33Z",
-          "updated_at": "2026-12-17T20:24:33Z",
-          "run_started_at": "2026-12-17T20:24:33Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50149582021",
-          "run_attempt": 1
-        },
-        {
-          "id": 50131287763,
-          "name": "urunc CI",
-          "status": "completed",
-          "conclusion": "action_required",
-          "run_number": 3507,
-          "created_at": "2026-12-17T18:52:46Z",
-          "updated_at": "2026-12-17T18:52:46Z",
-          "run_started_at": "2026-12-17T18:52:46Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50131287763",
-          "run_attempt": 1
-        },
-        {
-          "id": 50108530079,
-          "name": "urunc CI",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 3506,
-          "created_at": "2026-12-17T17:02:19Z",
-          "updated_at": "2026-12-17T17:14:02Z",
-          "run_started_at": "2026-12-17T17:02:19Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079",
-          "jobs": [
-            {
-              "name": "check-labels",
-              "conclusion": "success",
-              "duration_sec": 10,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154498938803"
-            },
-            {
-              "name": "ci-on-push / Detect test changes",
-              "conclusion": "success",
-              "duration_sec": 10,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499382964"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Lint Commit Messages (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 17,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383155"
-            },
-            {
-              "name": "ci-on-push / Lint code / lint (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 71,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383177"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Spell Check Repo (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 21,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383229"
-            },
-            {
-              "name": "ci-on-push / Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 50,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383233"
-            },
-            {
-              "name": "ci-on-push / Unit tests / unit-test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 48,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383244"
-            },
-            {
-              "name": "ci-on-push / Build / build (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 44,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383258"
-            },
-            {
-              "name": "ci-on-push / Build / build (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 73,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383266"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Check License Headers (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 40,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154499383284"
-            },
-            {
-              "name": "ci-on-push / Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 422,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378374"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_docker)",
-              "conclusion": "success",
-              "duration_sec": 226,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378508"
-            },
-            {
-              "name": "ci-on-push / Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 426,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378512"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
-              "conclusion": "success",
-              "duration_sec": 296,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378538"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_ctr)",
-              "conclusion": "success",
-              "duration_sec": 265,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378541"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_docker)",
-              "conclusion": "success",
-              "duration_sec": 321,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378567"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_nerdctl)",
-              "conclusion": "success",
-              "duration_sec": 561,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378576"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
-              "conclusion": "success",
-              "duration_sec": 240,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378646"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
-              "conclusion": "success",
-              "duration_sec": 180,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378675"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_crictl)",
-              "conclusion": "success",
-              "duration_sec": 259,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500378688"
-            },
-            {
-              "name": "ci-on-push / E2E test (PR test code)",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108530079/job/154500382793"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 50105829600,
-          "name": "urunc CI",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 3505,
-          "created_at": "2026-12-17T16:49:35Z",
-          "updated_at": "2026-12-17T17:01:41Z",
-          "run_started_at": "2026-12-17T16:49:35Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600",
-          "jobs": [
-            {
-              "name": "check-labels",
-              "conclusion": "success",
-              "duration_sec": 13,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489373355"
-            },
-            {
-              "name": "ci-on-push / Detect test changes",
-              "conclusion": "success",
-              "duration_sec": 10,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489627817"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Spell Check Repo (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 17,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628259"
-            },
-            {
-              "name": "ci-on-push / Build / build (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 44,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628293"
-            },
-            {
-              "name": "ci-on-push / Build / build (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 65,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628339"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Check License Headers (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 43,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628377"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Lint Commit Messages (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 22,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628390"
-            },
-            {
-              "name": "ci-on-push / Unit tests / unit-test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 57,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628557"
-            },
-            {
-              "name": "ci-on-push / Lint code / lint (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 79,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628664"
-            },
-            {
-              "name": "ci-on-push / Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 55,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154489628854"
-            },
-            {
-              "name": "ci-on-push / E2E test (PR test code)",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490936900"
-            },
-            {
-              "name": "ci-on-push / Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 422,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490949220"
-            },
-            {
-              "name": "ci-on-push / Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 427,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490949377"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
-              "conclusion": "success",
-              "duration_sec": 213,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490949984"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_nerdctl)",
-              "conclusion": "success",
-              "duration_sec": 578,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950029"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_crictl)",
-              "conclusion": "success",
-              "duration_sec": 264,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950065"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
-              "conclusion": "success",
-              "duration_sec": 196,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950105"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
-              "conclusion": "success",
-              "duration_sec": 314,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950200"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_docker)",
-              "conclusion": "success",
-              "duration_sec": 328,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950202"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04-arm, test_docker)",
-              "conclusion": "success",
-              "duration_sec": 204,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950203"
-            },
-            {
-              "name": "ci-on-push / E2E test / VM test (ubuntu-24.04, test_ctr)",
-              "conclusion": "success",
-              "duration_sec": 263,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105829600/job/154490950264"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 50105102741,
-          "name": "urunc CI",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 3504,
-          "created_at": "2026-12-17T16:46:07Z",
-          "updated_at": "2026-12-17T16:46:34Z",
-          "run_started_at": "2026-12-17T16:46:07Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102741",
-          "jobs": [
-            {
-              "name": "check-labels",
-              "conclusion": "success",
-              "duration_sec": 12,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102741/job/154486768648"
-            },
-            {
-              "name": "ci-on-push",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102741/job/154487088737"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 49844835294,
-          "name": "urunc CI",
-          "status": "completed",
-          "conclusion": "failure",
-          "run_number": 3503,
-          "created_at": "2026-12-16T16:21:11Z",
-          "updated_at": "2026-12-16T16:22:36Z",
-          "run_started_at": "2026-12-16T16:21:11Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294",
-          "jobs": [
-            {
-              "name": "check-labels",
-              "conclusion": "success",
-              "duration_sec": 13,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153587863467"
-            },
-            {
-              "name": "ci-on-push / Detect test changes",
-              "conclusion": "success",
-              "duration_sec": 14,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588059747"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Lint Commit Messages (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 25,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060374"
-            },
-            {
-              "name": "ci-on-push / Lint code / lint (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 61,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060391"
-            },
-            {
-              "name": "ci-on-push / Unit tests / unit-test (amd64, ubuntu-24.04)",
-              "conclusion": "failure",
-              "duration_sec": 52,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060506"
-            },
-            {
-              "name": "ci-on-push / Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 53,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060532"
-            },
-            {
-              "name": "ci-on-push / Build / build (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 63,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060557"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Check License Headers (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 49,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060572"
-            },
-            {
-              "name": "ci-on-push / Lint Files \u0026 commits / Spell Check Repo (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 19,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060605"
-            },
-            {
-              "name": "ci-on-push / Build / build (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 55,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060833"
-            },
-            {
-              "name": "ci-on-push / E2E test",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588954659"
-            },
-            {
-              "name": "ci-on-push / E2E test (PR test code)",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588955160"
-            },
-            {
-              "name": "ci-on-push / Kubernetes test",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588955499"
-            }
-          ],
-          "failed_jobs": [
-            {
-              "id": 153588060506,
-              "name": "ci-on-push / Unit tests / unit-test (amd64, ubuntu-24.04)",
-              "conclusion": "failure",
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835294/job/153588060506",
-              "log_snippet": "[Test Failure] — 17 signal(s) found\n────────────────────────────────────────────────\n-\u003e Test Failure\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/helpers.go:23:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:42:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:43:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:44:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/fieldpath.pb.go:40:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/event.pb.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/internal/status/status.go:37:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/internal/pretty/pretty.go:27:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/binarylog/grpc_binarylog_v1/binarylog.pb.go:30:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/task/v3/shim.pb.go:30:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/typeurl/v2@v2.3.0/types.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  ##[error]../../../go/pkg/mod/github.com/containerd/containerd/v2@v2.4.3/pkg/protobuf/types/types.go:23:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n  FAIL\tgithub.com/urunc-dev/urunc/pkg/containerd-shim [setup failed]\n  FAIL\tgithub.com/urunc-dev/urunc/pkg/containerd-shim/containerd [setup failed]\n  FAIL\tgithub.com/urunc-dev/urunc/pkg/unikontainers [setup failed]\n-\u003e Build Failure\n  make: *** [Makefile:270: unittest_nonroot] Error 1\n  ##[error]Process completed with exit code 2.",
-              "raw_log": "Added go to the path\nSuccessfully set up Go version 1.27.3\ngo version go1.27.3 linux/amd64\n2026-12-16T16:21:47.9925863Z\n##[group]go env\nAR='ar'\nCC='gcc'\nCGO_CFLAGS='-O2 -g'\nCGO_CPPFLAGS=''\nCGO_CXXFLAGS='-O2 -g'\nCGO_ENABLED='1'\nCGO_FFLAGS='-O2 -g'\nCGO_LDFLAGS='-O2 -g'\nCXX='g++'\nGCCGO='gccgo'\nGO111MODULE=''\nGOAMD64='v1'\nGOARCH='amd64'\nGOAUTH='netrc'\nGOBIN='/home/runner/go/bin'\nGOCACHE='/home/runner/.cache/go-build'\nGOCACHEPROG=''\nGODEBUG=''\nGOENV='/home/runner/.config/go/env'\nGOEXE=''\nGOEXPERIMENT=''\nGOFIPS140='off'\nGOFLAGS=''\nGOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build626543473=/tmp/go-build -gno-record-gcc-switches'\nGOHOSTARCH='amd64'\nGOHOSTOS='linux'\nGOINSECURE=''\nGOMOD='/home/runner/work/urunc/urunc/go.mod'\nGOMODCACHE='/home/runner/go/pkg/mod'\nGONOPROXY=''\nGONOSUMDB=''\nGOOS='linux'\nGOPACKAGESDRIVER=''\nGOPATH='/home/runner/go'\nGOPRIVATE=''\nGOPROXY='https://proxy.golang.org,direct'\nGOSUMDB='sum.golang.org'\nGOTELEMETRY='local'\nGOTELEMETRYDIR='/home/runner/.config/go/telemetry'\nGOTMPDIR=''\nGOTOOLCHAIN='local'\nGOVCS=''\nGOVERSION='go1.27.3'\nGOWORK=''\nPKG_CONFIG='pkg-config'\n2026-12-16T16:21:48.4952830Z\n##[endgroup]\n##[group]Run make unittest_nonroot\nmake unittest_nonroot\nshell: /usr/bin/bash -e {0}\nenv:\nGOTOOLCHAIN: local\n##[endgroup]\nUnit testing without the tests that need root\ngo: downloading github.com/containerd/containerd/api v1.12.0\ngo: downloading github.com/containerd/containerd/v2 v2.4.3\ngo: downloading github.com/containerd/log v0.2.0\ngo: downloading github.com/containerd/ttrpc v1.2.10\ngo: downloading github.com/containerd/plugin v1.1.0\ngo: downloading golang.org/x/sys v0.51.0\ngo: downloading google.golang.org/protobuf v1.36.12\ngo: downloading github.com/BurntSushi/toml v1.6.0\ngo: downloading github.com/cyphar/filepath-securejoin v0.7.0\ngo: downloading github.com/moby/sys/mountinfo v0.8.0\ngo: downloading github.com/moby/sys/userns v0.2.1\ngo: downloading github.com/opencontainers/cgroups v0.1.2\ngo: downloading github.com/opencontainers/runc v1.6.0\ngo: downloading github.com/opencontainers/runtime-spec v1.3.0\ngo: downloading github.com/sirupsen/logrus v1.10.2\ngo: downloading github.com/vishvananda/netlink v1.3.1\ngo: downloading github.com/nubificus/hedge_cli v0.0.3\ngo: downloading github.com/stretchr/testify v1.12.1\ngo: downloading github.com/cavaliergopher/cpio v1.0.1\ngo: downloading github.com/jackpal/gateway v1.2.2\ngo: downloading github.com/hashicorp/go-version v1.9.0\ngo: downloading github.com/rs/zerolog v1.35.1\ngo: downloading github.com/containerd/errdefs/pkg v0.3.0\ngo: downloading github.com/containerd/errdefs v1.0.0\ngo: downloading github.com/opencontainers/image-spec v1.1.1\ngo: downloading google.golang.org/grpc v1.85.1\ngo: downloading github.com/containerd/cgroups/v3 v3.1.3\ngo: downloading github.com/containerd/go-runc v1.2.1\ngo: downloading github.com/containerd/typeurl/v2 v2.3.0\ngo: downloading github.com/containerd/fifo v1.1.0\ngo: downloading github.com/mdlayher/vsock v1.3.0\ngo: downloading golang.org/x/sync v0.25.0\ngo: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b\ngo: downloading github.com/containerd/continuity v0.5.0\ngo: downloading github.com/coreos/go-systemd/v22 v22.7.0\ngo: downloading github.com/godbus/dbus/v5 v5.2.4\ngo: downloading github.com/checkpoint-restore/go-criu/v8 v8.5.0\ngo: downloading github.com/containerd/console v1.0.5\ngo: downloading github.com/moby/sys/user v0.5.1\ngo: downloading github.com/mrunalp/fileutils v0.5.1\ngo: downloading github.com/opencontainers/selinux v1.15.1\ngo: downloading github.com/vishvananda/netns v0.0.5\ngo: downloading github.com/mattn/go-colorable v0.1.16\ngo: downloading github.com/containerd/platforms v1.0.0-rc.5\ngo: downloading github.com/opencontainers/go-digest v1.0.0\ngo: downloading golang.org/x/net v0.63.0\ngo: downloading github.com/docker/go-units v0.5.0\ngo: downloading github.com/cilium/ebpf v0.22.0\ngo: downloading github.com/mdlayher/socket v0.8.0\ngo: downloading github.com/aperturerobotics/protobuf-go-lite v0.19.0\ngo: downloading github.com/moby/sys/capability v0.5.0\ngo: downloading go.yaml.in/yaml/v3 v3.0.6\ngo: downloading github.com/klauspost/compress v1.20.3\ngo: downloading github.com/mattn/go-isatty v0.0.24\ngo: downloading golang.org/x/text v0.44.0\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/helpers.go:23:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:42:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:43:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:44:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/fieldpath.pb.go:40:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/event.pb.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/internal/status/status.go:37:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/internal/pretty/pretty.go:27:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/binarylog/grpc_binarylog_v1/binarylog.pb.go:30:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/task/v3/shim.pb.go:30:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/typeurl/v2@v2.3.0/types.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/v2@v2.4.3/pkg/protobuf/types/types.go:23:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\nFAIL\tgithub.com/urunc-dev/urunc/pkg/containerd-shim [setup failed]\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:42:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:43:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:44:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/helpers.go:23:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/internal/status/status.go:37:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/internal/pretty/pretty.go:27:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/google.golang.org/grpc@v1.85.1/binarylog/grpc_binarylog_v1/binarylog.pb.go:30:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/event.pb.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/task/v3/shim.pb.go:30:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/v2@v2.4.3/pkg/protobuf/types/types.go:23:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/fieldpath.pb.go:40:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/containerd-shim/containerd\n##[error]../../../go/pkg/mod/github.com/containerd/typeurl/v2@v2.3.0/types.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\nFAIL\tgithub.com/urunc-dev/urunc/pkg/containerd-shim/containerd [setup failed]\n# github.com/urunc-dev/urunc/pkg/unikontainers\nFAIL\tgithub.com/urunc-dev/urunc/pkg/unikontainers [setup failed]\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:42:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/unikontainers\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:43:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/unikontainers\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/fieldpath.pb.go:40:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/unikontainers\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/runtime/bootstrap/v1/bootstrap.pb.go:44:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n# github.com/urunc-dev/urunc/pkg/unikontainers\n##[error]../../../go/pkg/mod/github.com/containerd/containerd/api@v1.12.0/types/event.pb.go:28:2: google.golang.org/protobuf@v1.36.12: read \"https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip\": stream error: stream ID 19; INTERNAL_ERROR; received from peer\n=== RUN   TestNewNetworkManager\n=== RUN   TestNewNetworkManager/static_network_manager\n=== PAUSE TestNewNetworkManager/static_network_manager\n=== RUN   TestNewNetworkManager/dynamic_network_manager\n=== PAUSE TestNewNetworkManager/dynamic_network_manager\n=== RUN   TestNewNetworkManager/invalid_network_type\n=== PAUSE TestNewNetworkManager/invalid_network_type\n=== CONT  TestNewNetworkManager/static_network_manager\n=== CONT  TestNewNetworkManager/invalid_network_type\n=== CONT  TestNewNetworkManager/dynamic_network_manager\n--- PASS: TestNewNetworkManager (0.00s)\n--- PASS: TestNewNetworkManager/static_network_manager (0.00s)\n--- PASS: TestNewNetworkManager/invalid_network_type (0.00s)\n--- PASS: TestNewNetworkManager/dynamic_network_manager (0.00s)\nPASS\nok  \tgithub.com/urunc-dev/urunc/pkg/network\t0.006s\n=== RUN   TestCloudHypervisorBuildExecCmdSocket\n=== PAUSE TestCloudHypervisorBuildExecCmdSocket\n=== RUN   TestFirecrackerBuildExecCmdSocket\n=== PAUSE TestFirecrackerBuildExecCmdSocket\n=== RUN   TestHvtBuildExecCmd\n=== PAUSE TestHvtBuildExecCmd\n=== RUN   TestHvtUnikernelPathIsAlwaysOneArgvElement\n=== PAUSE TestHvtUnikernelPathIsAlwaysOneArgvElement\n=== RUN   TestHvtGuestCommandIsASingleElement\n=== PAUSE TestHvtGuestCommandIsASingleElement\n=== RUN   TestHyperlightBuildExecCmd\n=== PAUSE TestHyperlightBuildExecCmd\n=== RUN   TestHyperlightUsesTUNTAP\n=== PAUSE TestHyperlightUsesTUNTAP\n=== RUN   TestQemuBuildExecCmd\n=== PAUSE TestQemuBuildExecCmd\n=== RUN   TestQemuUnikernelPathIsAlwaysOneArgvElement\n=== PAUSE TestQemuUnikernelPathIsAlwaysOneArgvElement\n=== RUN   TestQemuGuestCommandIsASingleAppendValue\n=== PAUSE TestQemuGuestCommandIsASingleAppendValue\n=== RUN   TestSptBuildExecCmd\n=== PAUSE TestSptBuildExecCmd\n=== RUN   TestSptUnikernelPathIsAlwaysOneArgvElement\n=== PAUSE TestSptUnikernelPathIsAlwaysOneArgvElement\n=== RUN   TestSptGuestCommandIsASingleElement\n=== PAUSE TestSptGuestCommandIsASingleElement\n=== RUN   TestBytesToMiB\n=== PAUSE TestBytesToMiB\n=== RUN   TestBytesToMB\n=== PAUSE TestBytesToMB\n=== RUN   TestSignalProcessRefusesInvalidPid\n--- PASS: TestSignalProcessRefusesInvalidPid (0.00s)\n=== RUN   TestKillProcessRefusesInvalidPid\n--- PASS: TestKillProcessRefusesInvalidPid (0.00s)\n=== RUN   TestVMMSignalStopRefuseInvalidPid\n--- PASS: TestVMMSignalStopRefuseInvalidPid (0.00s)\n=== RUN   TestSignalProcessReachesSysKill\n--- PASS: TestSignalProcessReachesSysKill (0.00s)\n=== RUN   TestSupportsControlSocket\n=== PAUSE TestSupportsControlSocket\n=== RUN   TestVMMFactoryQemuVhostFalse\n=== PAUSE TestVMMFactoryQemuVhostFalse\n=== RUN   TestVMMFactoryQemuVhostTrue\n=== PAUSE TestVMMFactoryQemuVhostTrue\n=== RUN   TestVMMFactoryNonQemuIgnoresVhost\n=== PAUSE TestVMMFactoryNonQemuIgnoresVhost\n=== CONT  TestCloudHypervisorBuildExecCmdSocket\n=== RUN   TestCloudHypervisorBuildExecCmdSocket/configured_SocketPath_renders_--api-socket_on_that_path\n=== PAUSE TestCloudHypervisorBuildExecCmdSocket/configured_SocketPath_renders_--api-socket_on_that_path\n=== RUN   TestCloudHypervisorBuildExecCmdSocket/unset_SocketPath_omits_--api-socket\n=== PAUSE TestCloudHypervisorBuildExecCmdSocket/unset_SocketPath_omits_--api-socket\n=== CONT  TestCloudHypervisorBuildExecCmdSocket/configured_SocketPath_renders_--api-socket_on_that_path\n=== CONT  TestVMMFactoryNonQemuIgnoresVhost\n--- PASS: TestVMMFactoryNonQemuIgnoresVhost (0.00s)\n=== CONT  TestVMMFactoryQemuVhostTrue\n--- PASS: TestVMMFactoryQemuVhostTrue (0.00s)\n=== CONT  TestVMMFactoryQemuVhostFalse\n--- PASS: TestVMMFactoryQemuVhostFalse (0.00s)\n=== CONT  TestSupportsControlSocket\n=== RUN   TestSupportsControlSocket/qemu\n=== PAUSE TestSupportsControlSocket/qemu\n=== RUN   TestSupportsControlSocket/firecracker\n=== PAUSE TestSupportsControlSocket/firecracker\n=== RUN   TestSupportsControlSocket/cloud-hypervisor\n=== PAUSE TestSupportsControlSocket/cloud-hypervisor\n=== RUN   TestSupportsControlSocket/hvt\n=== PAUSE TestSupportsControlSocket/hvt\n=== RUN   TestSupportsControlSocket/spt\n=== PAUSE TestSupportsControlSocket/spt\n=== RUN   TestSupportsControlSocket/hedge\n=== PAUSE TestSupportsControlSocket/hedge\n=== RUN   TestSupportsControlSocket/hyperlight\n=== PAUSE TestSupportsControlSocket/hyperlight\n=== CONT  TestSupportsControlSocket/qemu\n=== CONT  TestBytesToMB\n=== RUN   TestBytesToMB/zero\n=== PAUSE TestBytesToMB/zero\n=== RUN   TestBytesToMB/less_than_one_MB_truncates_to_zero\n=== PAUSE TestBytesToMB/less_than_one_MB_truncates_to_zero\n=== RUN   TestBytesToMB/exactly_one_MB\n=== PAUSE TestBytesToMB/exactly_one_MB\n=== RUN   TestBytesToMB/exactly_two_MB\n=== PAUSE TestBytesToMB/exactly_two_MB\n=== RUN   TestBytesToMB/non-multiple_truncates_down\n=== PAUSE TestBytesToMB/non-multiple_truncates_down\n=== RUN   TestBytesToMB/large_value\n=== PAUSE TestBytesToMB/large_value\n=== CONT  TestBytesToMB/zero\n=== CONT  TestBytesToMiB\n=== RUN   TestBytesToMiB/zero\n=== PAUSE TestBytesToMiB/zero\n=== RUN   TestBytesToMiB/less_than_one_MiB_truncates_to_zero\n=== PAUSE TestBytesToMiB/less_than_one_MiB_truncates_to_zero\n=== RUN   TestBytesToMiB/exactly_one_MiB\n=== PAUSE TestBytesToMiB/exactly_one_MiB\n=== RUN   TestBytesToMiB/exactly_two_MiB\n=== PAUSE TestBytesToMiB/exactly_two_MiB\n=== RUN   TestBytesToMiB/non-multiple_truncates_down\n=== PAUSE TestBytesToMiB/non-multiple_truncates_down\n=== RUN   TestBytesToMiB/large_value\n=== PAUSE TestBytesToMiB/large_value\n=== CONT  TestBytesToMiB/zero\n=== CONT  TestSptGuestCommandIsASingleElement\n--- PASS: TestSptGuestCommandIsASingleElement (0.00s)\n=== CONT  TestSptUnikernelPathIsAlwaysOneArgvElement\n--- PASS: TestSptUnikernelPathIsAlwaysOneArgvElement (0.00s)\n=== CONT  TestSptBuildExecCmd\n=== RUN   TestSptBuildExecCmd/defaults_render_the_baseline_solo5_command\n=== PAUSE TestSptBuildExecCmd/defaults_render_the_baseline_solo5_command\n=== RUN   TestSptBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB\n=== PAUSE TestSptBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB\n=== RUN   TestSptBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set\n=== PAUSE TestSptBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set\n=== RUN   TestSptBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths\n=== PAUSE TestSptBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths\n=== RUN   TestSptBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== PAUSE TestSptBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestSptBuildExecCmd/defaults_render_the_baseline_solo5_command\n=== CONT  TestQemuGuestCommandIsASingleAppendValue\n--- PASS: TestQemuGuestCommandIsASingleAppendValue (0.00s)\n=== CONT  TestQemuUnikernelPathIsAlwaysOneArgvElement\n--- PASS: TestQemuUnikernelPathIsAlwaysOneArgvElement (0.00s)\n=== CONT  TestQemuBuildExecCmd\n=== RUN   TestQemuBuildExecCmd/defaults_render_baseline_qemu_command\n=== PAUSE TestQemuBuildExecCmd/defaults_render_baseline_qemu_command\n=== RUN   TestQemuBuildExecCmd/configured_SocketPath_renders_-qmp_on_that_path\n=== PAUSE TestQemuBuildExecCmd/configured_SocketPath_renders_-qmp_on_that_path\n=== RUN   TestQemuBuildExecCmd/unset_SocketPath_omits_-qmp\n=== PAUSE TestQemuBuildExecCmd/unset_SocketPath_omits_-qmp\n=== RUN   TestQemuBuildExecCmd/custom_MemSizeB_renders_-m_in_MB\n=== PAUSE TestQemuBuildExecCmd/custom_MemSizeB_renders_-m_in_MB\n=== RUN   TestQemuBuildExecCmd/VCPUs_set_emits_-smp\n=== PAUSE TestQemuBuildExecCmd/VCPUs_set_emits_-smp\n=== RUN   TestQemuBuildExecCmd/Seccomp=true_emits_the_sandbox_flag_set\n=== PAUSE TestQemuBuildExecCmd/Seccomp=true_emits_the_sandbox_flag_set\n=== RUN   TestQemuBuildExecCmd/generic_tap_network_renders_-netdev_tap_with_params\n=== PAUSE TestQemuBuildExecCmd/generic_tap_network_renders_-netdev_tap_with_params\n=== RUN   TestQemuBuildExecCmd/vhost_on_emits_vhost=on\n=== PAUSE TestQemuBuildExecCmd/vhost_on_emits_vhost=on\n=== RUN   TestQemuBuildExecCmd/custom_MonitorNetCli_is_used_verbatim\n=== PAUSE TestQemuBuildExecCmd/custom_MonitorNetCli_is_used_verbatim\n=== RUN   TestQemuBuildExecCmd/InitrdPath_renders_-initrd\n=== PAUSE TestQemuBuildExecCmd/InitrdPath_renders_-initrd\n=== RUN   TestQemuBuildExecCmd/Sharedfs_9pfs_appends_the_guest-supplied_CLI_verbatim\n=== PAUSE TestQemuBuildExecCmd/Sharedfs_9pfs_appends_the_guest-supplied_CLI_verbatim\n=== RUN   TestQemuBuildExecCmd/Sharedfs_9pfs_with_a_guest_that_supplies_no_CLI_renders_nothing\n=== PAUSE TestQemuBuildExecCmd/Sharedfs_9pfs_with_a_guest_that_supplies_no_CLI_renders_nothing\n=== RUN   TestQemuBuildExecCmd/Sharedfs_virtiofs_renders_memory-backend-file_and_vhost-user-fs-pci\n=== PAUSE TestQemuBuildExecCmd/Sharedfs_virtiofs_renders_memory-backend-file_and_vhost-user-fs-pci\n=== RUN   TestQemuBuildExecCmd/generic_block_device_renders_virtio-blk_and_drive_flags\n=== PAUSE TestQemuBuildExecCmd/generic_block_device_renders_virtio-blk_and_drive_flags\n=== RUN   TestQemuBuildExecCmd/block_device_ExactArgs_is_used_verbatim\n=== PAUSE TestQemuBuildExecCmd/block_device_ExactArgs_is_used_verbatim\n=== RUN   TestQemuBuildExecCmd/MonitorCli_ExtraInitrd_is_appended_as_-initrd\n=== PAUSE TestQemuBuildExecCmd/MonitorCli_ExtraInitrd_is_appended_as_-initrd\n=== RUN   TestQemuBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== PAUSE TestQemuBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestBytesToMB/large_value\n=== CONT  TestHyperlightBuildExecCmd\n=== RUN   TestHyperlightBuildExecCmd/kernel,_initrd_and_memory\n=== PAUSE TestHyperlightBuildExecCmd/kernel,_initrd_and_memory\n=== CONT  TestCloudHypervisorBuildExecCmdSocket/unset_SocketPath_omits_--api-socket\n--- PASS: TestCloudHypervisorBuildExecCmdSocket (0.00s)\n--- PASS: TestCloudHypervisorBuildExecCmdSocket/configured_SocketPath_renders_--api-socket_on_that_path (0.00s)\n--- PASS: TestCloudHypervisorBuildExecCmdSocket/unset_SocketPath_omits_--api-socket (0.00s)\n=== CONT  TestHyperlightUsesTUNTAP\n--- PASS: TestHyperlightUsesTUNTAP (0.00s)\n=== CONT  TestHvtUnikernelPathIsAlwaysOneArgvElement\n--- PASS: TestHvtUnikernelPathIsAlwaysOneArgvElement (0.00s)\n=== CONT  TestHvtBuildExecCmd\n=== RUN   TestHvtBuildExecCmd/defaults_render_the_baseline_solo5_command\n=== PAUSE TestHvtBuildExecCmd/defaults_render_the_baseline_solo5_command\n=== RUN   TestHvtBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB\n=== PAUSE TestHvtBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB\n=== RUN   TestHvtBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set\n=== PAUSE TestHvtBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set\n=== RUN   TestHvtBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths\n=== PAUSE TestHvtBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths\n=== RUN   TestHvtBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== PAUSE TestHvtBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestHvtGuestCommandIsASingleElement\n--- PASS: TestHvtGuestCommandIsASingleElement (0.00s)\n=== CONT  TestBytesToMiB/exactly_two_MiB\n=== CONT  TestBytesToMB/non-multiple_truncates_down\n=== CONT  TestBytesToMB/exactly_two_MB\n=== CONT  TestBytesToMB/exactly_one_MB\n=== CONT  TestBytesToMB/less_than_one_MB_truncates_to_zero\n--- PASS: TestBytesToMB (0.00s)\n--- PASS: TestBytesToMB/zero (0.00s)\n--- PASS: TestBytesToMB/large_value (0.00s)\n--- PASS: TestBytesToMB/non-multiple_truncates_down (0.00s)\n--- PASS: TestBytesToMB/exactly_two_MB (0.00s)\n--- PASS: TestBytesToMB/exactly_one_MB (0.00s)\n--- PASS: TestBytesToMB/less_than_one_MB_truncates_to_zero (0.00s)\n=== RUN   TestQemuBuildExecCmd/VAccel_vsock_emits_vhost-vsock-pci_with_the_configured_guest_CID\n=== PAUSE TestQemuBuildExecCmd/VAccel_vsock_emits_vhost-vsock-pci_with_the_configured_guest_CID\n=== RUN   TestQemuBuildExecCmd/kernel_command_is_appended_as_a_single_argument_after_-append\n=== PAUSE TestQemuBuildExecCmd/kernel_command_is_appended_as_a_single_argument_after_-append\n=== CONT  TestFirecrackerBuildExecCmdSocket\n=== RUN   TestFirecrackerBuildExecCmdSocket/configured_SocketPath_renders_--api-sock_and_keeps_--config-file\n=== PAUSE TestFirecrackerBuildExecCmdSocket/configured_SocketPath_renders_--api-sock_and_keeps_--config-file\n=== RUN   TestFirecrackerBuildExecCmdSocket/unset_SocketPath_restores_--no-api_and_omits_--api-sock\n=== PAUSE TestFirecrackerBuildExecCmdSocket/unset_SocketPath_restores_--no-api_and_omits_--api-sock\n=== CONT  TestBytesToMiB/large_value\n=== CONT  TestBytesToMiB/exactly_one_MiB\n=== CONT  TestBytesToMiB/less_than_one_MiB_truncates_to_zero\n=== RUN   TestHyperlightBuildExecCmd/no_unikernel_binary_leaves_the_embedded_kernel_to_hluk\n=== PAUSE TestHyperlightBuildExecCmd/no_unikernel_binary_leaves_the_embedded_kernel_to_hluk\n=== RUN   TestHyperlightBuildExecCmd/memory_below_one_MiB_is_left_to_hluk\n=== PAUSE TestHyperlightBuildExecCmd/memory_below_one_MiB_is_left_to_hluk\n=== RUN   TestHyperlightBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== PAUSE TestHyperlightBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== RUN   TestHyperlightBuildExecCmd/snapshot_resumes_the_guest_instead_of_booting_it\n=== PAUSE TestHyperlightBuildExecCmd/snapshot_resumes_the_guest_instead_of_booting_it\n=== RUN   TestHyperlightBuildExecCmd/snapshot_with_MonitorCli_OtherArgs_appended_verbatim\n=== PAUSE TestHyperlightBuildExecCmd/snapshot_with_MonitorCli_OtherArgs_appended_verbatim\n=== RUN   TestHyperlightBuildExecCmd/snapshot_takes_no_kernel,_initrd_or_memory\n=== PAUSE TestHyperlightBuildExecCmd/snapshot_takes_no_kernel,_initrd_or_memory\n=== RUN   TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_booted_guest\n=== PAUSE TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_booted_guest\n=== RUN   TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_resumed_guest\n=== PAUSE TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_resumed_guest\n=== RUN   TestHyperlightBuildExecCmd/the_container's_resolv.conf_is_installed_in_a_networked_guest\n=== PAUSE TestHyperlightBuildExecCmd/the_container's_resolv.conf_is_installed_in_a_networked_guest\n=== RUN   TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_booted_guest_serves_on\n=== PAUSE TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_booted_guest_serves_on\n=== RUN   TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_resumed_guest_serves_on\n=== PAUSE TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_resumed_guest_serves_on\n=== RUN   TestHyperlightBuildExecCmd/a_container_without_a_network_leaves_the_guest_to_hluk's_default_of_none\n=== PAUSE TestHyperlightBuildExecCmd/a_container_without_a_network_leaves_the_guest_to_hluk's_default_of_none\n=== RUN   TestHyperlightBuildExecCmd/no_initrd_is_an_error\n=== PAUSE TestHyperlightBuildExecCmd/no_initrd_is_an_error\n=== CONT  TestBytesToMiB/non-multiple_truncates_down\n--- PASS: TestBytesToMiB (0.00s)\n--- PASS: TestBytesToMiB/zero (0.00s)\n--- PASS: TestBytesToMiB/exactly_two_MiB (0.00s)\n--- PASS: TestBytesToMiB/large_value (0.00s)\n--- PASS: TestBytesToMiB/exactly_one_MiB (0.00s)\n--- PASS: TestBytesToMiB/less_than_one_MiB_truncates_to_zero (0.00s)\n--- PASS: TestBytesToMiB/non-multiple_truncates_down (0.00s)\n=== CONT  TestSptBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestSptBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set\n=== CONT  TestSptBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths\n=== CONT  TestSptBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB\n--- PASS: TestSptBuildExecCmd (0.00s)\n--- PASS: TestSptBuildExecCmd/defaults_render_the_baseline_solo5_command (0.00s)\n--- PASS: TestSptBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim (0.00s)\n--- PASS: TestSptBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set (0.00s)\n--- PASS: TestSptBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths (0.00s)\n--- PASS: TestSptBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB (0.00s)\n=== CONT  TestSupportsControlSocket/spt\n=== CONT  TestSupportsControlSocket/hvt\n=== CONT  TestSupportsControlSocket/firecracker\n=== CONT  TestSupportsControlSocket/hyperlight\n=== CONT  TestQemuBuildExecCmd/defaults_render_baseline_qemu_command\n=== CONT  TestSupportsControlSocket/hedge\n=== CONT  TestHvtBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestHvtBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths\n=== CONT  TestHvtBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set\n=== CONT  TestHvtBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB\n=== CONT  TestHyperlightBuildExecCmd/kernel,_initrd_and_memory\n=== CONT  TestSupportsControlSocket/cloud-hypervisor\n--- PASS: TestSupportsControlSocket (0.00s)\n--- PASS: TestSupportsControlSocket/qemu (0.00s)\n--- PASS: TestSupportsControlSocket/spt (0.00s)\n--- PASS: TestSupportsControlSocket/hvt (0.00s)\n--- PASS: TestSupportsControlSocket/firecracker (0.00s)\n--- PASS: TestSupportsControlSocket/hyperlight (0.00s)\n--- PASS: TestSupportsControlSocket/hedge (0.00s)\n--- PASS: TestSupportsControlSocket/cloud-hypervisor (0.00s)\n=== CONT  TestHvtBuildExecCmd/defaults_render_the_baseline_solo5_command\n--- PASS: TestHvtBuildExecCmd (0.00s)\n--- PASS: TestHvtBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim (0.00s)\n--- PASS: TestHvtBuildExecCmd/block_devices_render_--block:ID=PATH_and_skip_empty_paths (0.00s)\n--- PASS: TestHvtBuildExecCmd/MonitorNetCli_is_used_verbatim_when_a_tap_device_is_set (0.00s)\n--- PASS: TestHvtBuildExecCmd/custom_MemSizeB_renders_--mem_in_MB (0.00s)\n--- PASS: TestHvtBuildExecCmd/defaults_render_the_baseline_solo5_command (0.00s)\n=== CONT  TestFirecrackerBuildExecCmdSocket/configured_SocketPath_renders_--api-sock_and_keeps_--config-file\n=== CONT  TestQemuBuildExecCmd/kernel_command_is_appended_as_a_single_argument_after_-append\n=== CONT  TestQemuBuildExecCmd/block_device_ExactArgs_is_used_verbatim\n=== CONT  TestQemuBuildExecCmd/generic_block_device_renders_virtio-blk_and_drive_flags\n=== CONT  TestQemuBuildExecCmd/Sharedfs_virtiofs_renders_memory-backend-file_and_vhost-user-fs-pci\n=== CONT  TestQemuBuildExecCmd/Sharedfs_9pfs_with_a_guest_that_supplies_no_CLI_renders_nothing\n=== CONT  TestQemuBuildExecCmd/Sharedfs_9pfs_appends_the_guest-supplied_CLI_verbatim\n=== CONT  TestQemuBuildExecCmd/InitrdPath_renders_-initrd\n=== CONT  TestQemuBuildExecCmd/custom_MonitorNetCli_is_used_verbatim\n=== CONT  TestQemuBuildExecCmd/vhost_on_emits_vhost=on\n=== CONT  TestQemuBuildExecCmd/generic_tap_network_renders_-netdev_tap_with_params\n=== CONT  TestQemuBuildExecCmd/Seccomp=true_emits_the_sandbox_flag_set\n=== CONT  TestQemuBuildExecCmd/VCPUs_set_emits_-smp\n=== CONT  TestQemuBuildExecCmd/custom_MemSizeB_renders_-m_in_MB\n=== CONT  TestQemuBuildExecCmd/unset_SocketPath_omits_-qmp\n=== CONT  TestQemuBuildExecCmd/configured_SocketPath_renders_-qmp_on_that_path\n=== CONT  TestQemuBuildExecCmd/VAccel_vsock_emits_vhost-vsock-pci_with_the_configured_guest_CID\n=== CONT  TestHyperlightBuildExecCmd/no_initrd_is_an_error\n=== CONT  TestHyperlightBuildExecCmd/a_container_without_a_network_leaves_the_guest_to_hluk's_default_of_none\n=== CONT  TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_resumed_guest_serves_on\n=== CONT  TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_booted_guest_serves_on\n=== CONT  TestHyperlightBuildExecCmd/the_container's_resolv.conf_is_installed_in_a_networked_guest\n=== CONT  TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_resumed_guest\n=== CONT  TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_booted_guest\n=== CONT  TestHyperlightBuildExecCmd/snapshot_takes_no_kernel,_initrd_or_memory\n=== CONT  TestHyperlightBuildExecCmd/snapshot_with_MonitorCli_OtherArgs_appended_verbatim\n=== CONT  TestHyperlightBuildExecCmd/snapshot_resumes_the_guest_instead_of_booting_it\n=== CONT  TestHyperlightBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestHyperlightBuildExecCmd/memory_below_one_MiB_is_left_to_hluk\n=== CONT  TestHyperlightBuildExecCmd/no_unikernel_binary_leaves_the_embedded_kernel_to_hluk\n--- PASS: TestHyperlightBuildExecCmd (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/kernel,_initrd_and_memory (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/no_initrd_is_an_error (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/a_container_without_a_network_leaves_the_guest_to_hluk's_default_of_none (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_resumed_guest_serves_on (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/the_ports_annotation_limits_what_a_booted_guest_serves_on (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/the_container's_resolv.conf_is_installed_in_a_networked_guest (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_resumed_guest (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/the_network_of_the_container_is_opened_to_a_booted_guest (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/snapshot_takes_no_kernel,_initrd_or_memory (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/snapshot_with_MonitorCli_OtherArgs_appended_verbatim (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/snapshot_resumes_the_guest_instead_of_booting_it (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/memory_below_one_MiB_is_left_to_hluk (0.00s)\n--- PASS: TestHyperlightBuildExecCmd/no_unikernel_binary_leaves_the_embedded_kernel_to_hluk (0.00s)\n=== CONT  TestQemuBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim\n=== CONT  TestQemuBuildExecCmd/MonitorCli_ExtraInitrd_is_appended_as_-initrd\n--- PASS: TestQemuBuildExecCmd (0.01s)\n--- PASS: TestQemuBuildExecCmd/defaults_render_baseline_qemu_command (0.00s)\n--- PASS: TestQemuBuildExecCmd/kernel_command_is_appended_as_a_single_argument_after_-append (0.00s)\n--- PASS: TestQemuBuildExecCmd/block_device_ExactArgs_is_used_verbatim (0.00s)\n--- PASS: TestQemuBuildExecCmd/generic_block_device_renders_virtio-blk_and_drive_flags (0.00s)\n--- PASS: TestQemuBuildExecCmd/Sharedfs_virtiofs_renders_memory-backend-file_and_vhost-user-fs-pci (0.00s)\n--- PASS: TestQemuBuildExecCmd/Sharedfs_9pfs_with_a_guest_that_supplies_no_CLI_renders_nothing (0.00s)\n--- PASS: TestQemuBuildExecCmd/Sharedfs_9pfs_appends_the_guest-supplied_CLI_verbatim (0.00s)\n--- PASS: TestQemuBuildExecCmd/InitrdPath_renders_-initrd (0.00s)\n--- PASS: TestQemuBuildExecCmd/custom_MonitorNetCli_is_used_verbatim (0.00s)\n--- PASS: TestQemuBuildExecCmd/vhost_on_emits_vhost=on (0.00s)\n--- PASS: TestQemuBuildExecCmd/generic_tap_network_renders_-netdev_tap_with_params (0.00s)\n--- PASS: TestQemuBuildExecCmd/Seccomp=true_emits_the_sandbox_flag_set (0.00s)\n--- PASS: TestQemuBuildExecCmd/VCPUs_set_emits_-smp (0.00s)\n--- PASS: TestQemuBuildExecCmd/custom_MemSizeB_renders_-m_in_MB (0.00s)\n--- PASS: TestQemuBuildExecCmd/unset_SocketPath_omits_-qmp (0.00s)\n--- PASS: TestQemuBuildExecCmd/configured_SocketPath_renders_-qmp_on_that_path (0.00s)\n--- PASS: TestQemuBuildExecCmd/VAccel_vsock_emits_vhost-vsock-pci_with_the_configured_guest_CID (0.00s)\n--- PASS: TestQemuBuildExecCmd/MonitorCli_OtherArgs_are_appended_verbatim (0.00s)\n--- PASS: TestQemuBuildExecCmd/MonitorCli_ExtraInitrd_is_appended_as_-initrd (0.00s)\n=== CONT  TestFirecrackerBuildExecCmdSocket/unset_SocketPath_restores_--no-api_and_omits_--api-sock\n--- PASS: TestFirecrackerBuildExecCmdSocket (0.00s)\n--- PASS: TestFirecrackerBuildExecCmdSocket/configured_SocketPath_renders_--api-sock_and_keeps_--config-file (0.00s)\n--- PASS: TestFirecrackerBuildExecCmdSocket/unset_SocketPath_restores_--no-api_and_omits_--api-sock (0.00s)\nPASS\nok  \tgithub.com/urunc-dev/urunc/pkg/unikontainers/hypervisors\t0.030s\n=== RUN   TestMergeFileMountsIntoInitrd\n--- PASS: TestMergeFileMountsIntoInitrd (0.00s)\n=== RUN   TestMergeFileMountsIntoInitrdCanonicalizesExistingNames\n--- PASS: TestMergeFileMountsIntoInitrdCanonicalizesExistingNames (0.00s)\n=== RUN   TestAddMissingParentsWalksTopDownAndTerminatesAtRoot\n=== RUN   TestAddMissingParentsWalksTopDownAndTerminatesAtRoot/etc/app/config\n=== RUN   TestAddMissingParentsWalksTopDownAndTerminatesAtRoot//etc/app/config\n--- PASS: TestAddMissingParentsWalksTopDownAndTerminatesAtRoot (0.00s)\n--- PASS: TestAddMissingParentsWalksTopDownAndTerminatesAtRoot/etc/app/config (0.00s)\n--- PASS: TestAddMissingParentsWalksTopDownAndTerminatesAtRoot//etc/app/config (0.00s)\n=== RUN   TestMergeFileMountsIntoInitrdAssignsUnusedInodes\n--- PASS: TestMergeFileMountsIntoInitrdAssignsUnusedInodes (0.00s)\n=== RUN   TestCopyFileMountsToInitrdStillAppendsArchive\n--- PASS: TestCopyFileMountsToInitrdStillAppendsArchive (0.00s)\n=== RUN   TestCopyFileToInitrdSkipsNonRegularSource\n--- PASS: TestCopyFileToInitrdSkipsNonRegularSource (0.00s)\n=== RUN   TestMergeFileMountsIntoInitrdWithoutRegularBindMountsDoesNotRewrite\n--- PASS: TestMergeFileMountsIntoInitrdWithoutRegularBindMountsDoesNotRewrite (0.00s)\n=== RUN   TestMergeFileMountsIntoInitrdParseFailureDoesNotMutateOriginal\n--- PASS: TestMergeFileMountsIntoInitrdParseFailureDoesNotMutateOriginal (0.00s)\n=== RUN   TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal\n=== RUN   TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/non-zero_trailer_size\n=== RUN   TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/invalid_trailer_name_field\n=== RUN   TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/missing_trailer\n=== RUN   TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/empty_initrd\n=== RUN   TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/truncated_trailer\n--- PASS: TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal (0.02s)\n--- PASS: TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/non-zero_trailer_size (0.00s)\n--- PASS: TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/invalid_trailer_name_field (0.00s)\n--- PASS: TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/missing_trailer (0.00s)\n--- PASS: TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/empty_initrd (0.00s)\n--- PASS: TestMergeFileMountsIntoInitrdInvalidTrailerDoesNotMutateOriginal/truncated_trailer (0.00s)\n=== RUN   TestInitrdUpdatesRefuseNonRegularInitrd\n=== RUN   TestInitrdUpdatesRefuseNonRegularInitrd/copy\n=== RUN   TestInitrdUpdatesRefuseNonRegularInitrd/merge\n=== RUN   TestInitrdUpdatesRefuseNonRegularInitrd/add\n--- PASS: TestInitrdUpdatesRefuseNonRegularInitrd (0.00s)\n--- PASS: TestInitrdUpdatesRefuseNonRegularInitrd/copy (0.00s)\n--- PASS: TestInitrdUpdatesRefuseNonRegularInitrd/merge (0.00s)\n--- PASS: TestInitrdUpdatesRefuseNonRegularInitrd/add (0.00s)\n=== RUN   TestInitrdUpdatesDoNotCreateMissingInitrd\n=== RUN   TestInitrdUpdatesDoNotCreateMissingInitrd/copy\n=== RUN   TestInitrdUpdatesDoNotCreateMissingInitrd/merge\n=== RUN   TestInitrdUpdatesDoNotCreateMissingInitrd/add\n--- PASS: TestInitrdUpdatesDoNotCreateMissingInitrd (0.01s)\n--- PASS: TestInitrdUpdatesDoNotCreateMissingInitrd/copy (0.00s)\n--- PASS: TestInitrdUpdatesDoNotCreateMissingInitrd/merge (0.01s)\n--- PASS: TestInitrdUpdatesDoNotCreateMissingInitrd/add (0.00s)\n=== RUN   TestInitrdUpdatesStayInsideRootfs\n=== RUN   TestInitrdUpdatesStayInsideRootfs/copy\n=== RUN   TestInitrdUpdatesStayInsideRootfs/merge\n=== RUN   TestInitrdUpdatesStayInsideRootfs/add\n--- PASS: TestInitrdUpdatesStayInsideRootfs (0.01s)\n--- PASS: TestInitrdUpdatesStayInsideRootfs/copy (0.00s)\n--- PASS: TestInitrdUpdatesStayInsideRootfs/merge (0.00s)\n--- PASS: TestInitrdUpdatesStayInsideRootfs/add (0.00s)\nPASS\nok  \tgithub.com/urunc-dev/urunc/pkg/unikontainers/initrd\t0.056s\n=== RUN   TestOpenAtRegularFile\n=== PAUSE TestOpenAtRegularFile\n=== RUN   TestOpenAtRefusesNonRegularFile\n=== PAUSE TestOpenAtRefusesNonRegularFile\n=== RUN   TestOpenAtMissingFile\n=== PAUSE TestOpenAtMissingFile\n=== RUN   TestOpenAtStaysInsideRootfs\n=== PAUSE TestOpenAtStaysInsideRootfs\n=== RUN   TestCreateFile\n=== PAUSE TestCreateFile\n=== RUN   TestCreateRefusesUncleanPath\n=== PAUSE TestCreateRefusesUncleanPath\n=== RUN   TestCreateRefusesExistingPath\n=== PAUSE TestCreateRefusesExistingPath\n=== RUN   TestCreateParentStaysInsideRootfs\n=== PAUSE TestCreateParentStaysInsideRootfs\n=== RUN   TestOpenHostWithStatRegularFile\n=== PAUSE TestOpenHostWithStatRegularFile\n=== RUN   TestOpenHostWithStatRelativePath\n--- PASS: TestOpenHostWithStatRelativePath (0.00s)\n=== RUN   TestOpenHostWithStatRefusesNonRegularFile\n=== PAUSE TestOpenHostWithStatRefusesNonRegularFile\n=== CONT  TestOpenAtRegularFile\n=== CONT  TestCreateRefusesUncleanPath\n--- PASS: TestCreateRefusesUncleanPath (0.00s)\n--- PASS: TestOpenAtRegularFile (0.00s)\n=== CONT  TestOpenHostWithStatRefusesNonRegularFile\n=== CONT  TestOpenHostWithStatRegularFile\n--- PASS: TestOpenHostWithStatRefusesNonRegularFile (0.00s)\n=== CONT  TestOpenAtStaysInsideRootfs\n--- PASS: TestOpenHostWithStatRegularFile (0.00s)\n=== CONT  TestCreateFile\n--- PASS: TestOpenAtStaysInsideRootfs (0.00s)\n=== CONT  TestOpenAtMissingFile\n--- PASS: TestOpenAtMissingFile (0.00s)\n=== CONT  TestOpenAtRefusesNonRegularFile\n--- PASS: TestCreateFile (0.00s)\n=== CONT  TestCreateParentStaysInsideRootfs\n--- PASS: TestOpenAtRefusesNonRegularFile (0.00s)\n=== CONT  TestCreateRefusesExistingPath\n--- PASS: TestCreateParentStaysInsideRootfs (0.00s)\n--- PASS: TestCreateRefusesExistingPath (0.00s)\nPASS\nok  \tgithub.com/urunc-dev/urunc/pkg/unikontainers/internal/confinedfd\t0.010s\n?   \tgithub.com/urunc-dev/urunc/pkg/unikontainers/types\t[no test files]\n=== RUN   TestFreeBSDCommandString\n=== PAUSE TestFreeBSDCommandString\n=== RUN   TestFreeBSDMonitorBlockCli\n=== PAUSE TestFreeBSDMonitorBlockCli\n=== RUN   TestFreeBSDMonitorSharedfsCli\n=== PAUSE TestFreeBSDMonitorSharedfsCli\n=== RUN   TestFreeBSDMonitorCli\n=== PAUSE TestFreeBSDMonitorCli\n=== RUN   TestFreeBSDBuildUrunitConfig\n=== PAUSE TestFreeBSDBuildUrunitConfig\n=== RUN   TestFreeBSDUsesUrunit\n=== PAUSE TestFreeBSDUsesUrunit\n=== RUN   TestFreeBSDPlainInit\n=== PAUSE TestFreeBSDPlainInit\n=== RUN   TestFreeBSDInitRootfsType\n=== PAUSE TestFreeBSDInitRootfsType\n=== RUN   TestHermitCommandString\n=== PAUSE TestHermitCommandString\n=== RUN   TestLinuxCommandStringHostname\n=== PAUSE TestLinuxCommandStringHostname\n=== RUN   TestLinuxUrunitArgs\n=== PAUSE TestLinuxUrunitArgs\n=== RUN   TestLinuxUrunitLongArgs\n=== PAUSE TestLinuxUrunitLongArgs\n=== RUN   TestMewzCommandString\n=== PAUSE TestMewzCommandString\n=== RUN   TestMirageInitSubnetMask\n=== RUN   TestMirageInitSubnetMask/non-/24_mask_is_used_correctly\n=== RUN   TestMirageInitSubnetMask//24_mask_still_works\n=== RUN   TestMirageInitSubnetMask/no_network_when_mask_is_empty\n--- PASS: TestMirageInitSubnetMask (0.00s)\n--- PASS: TestMirageInitSubnetMask/non-/24_mask_is_used_correctly (0.00s)\n--- PASS: TestMirageInitSubnetMask//24_mask_still_works (0.00s)\n--- PASS: TestMirageInitSubnetMask/no_network_when_mask_is_empty (0.00s)\n=== RUN   TestMirageNetDevName\n=== RUN   TestMirageNetDevName/uses_net_device_name_from_annotation\n=== PAUSE TestMirageNetDevName/uses_net_device_name_from_annotation\n=== RUN   TestMirageNetDevName/falls_back_to_service_when_annotation_is_absent\n=== PAUSE TestMirageNetDevName/falls_back_to_service_when_annotation_is_absent\n=== CONT  TestMirageNetDevName/uses_net_device_name_from_annotation\n=== CONT  TestMirageNetDevName/falls_back_to_service_when_annotation_is_absent\n--- PASS: TestMirageNetDevName (0.00s)\n--- PASS: TestMirageNetDevName/uses_net_device_name_from_annotation (0.00s)\n--- PASS: TestMirageNetDevName/falls_back_to_service_when_annotation_is_absent (0.00s)\n=== RUN   TestMirageBlkDevName\n=== RUN   TestMirageBlkDevName/uses_block_device_name_from_annotation\n=== PAUSE TestMirageBlkDevName/uses_block_device_name_from_annotation\n=== RUN   TestMirageBlkDevName/falls_back_to_storage_when_annotation_is_absent\n=== PAUSE TestMirageBlkDevName/falls_back_to_storage_when_annotation_is_absent\n=== CONT  TestMirageBlkDevName/uses_block_device_name_from_annotation\n=== CONT  TestMirageBlkDevName/falls_back_to_storage_when_annotation_is_absent\n--- PASS: TestMirageBlkDevName (0.00s)\n--- PASS: TestMirageBlkDevName/uses_block_device_name_from_annotation (0.00s)\n--- PASS: TestMirageBlkDevName/falls_back_to_storage_when_annotation_is_absent (0.00s)\n=== RUN   TestUnikraftMonitorCli\n=== PAUSE TestUnikraftMonitorCli\n=== CONT  TestFreeBSDCommandString\n=== RUN   TestFreeBSDCommandString/urunit_init,_ufs_rootfs,_config_drive_right_after_the_rootfs\n=== PAUSE TestFreeBSDCommandString/urunit_init,_ufs_rootfs,_config_drive_right_after_the_rootfs\n=== RUN   TestFreeBSDCommandString/urunit_init,_ext2fs_rootfs_with_one_volume\n=== PAUSE TestFreeBSDCommandString/urunit_init,_ext2fs_rootfs_with_one_volume\n=== RUN   TestFreeBSDCommandString/urunit_init,_9pfs_rootfs,_config_drive_as_vtbd0_(no_volumes)\n=== PAUSE TestFreeBSDCommandString/urunit_init,_9pfs_rootfs,_config_drive_as_vtbd0_(no_volumes)\n=== RUN   TestFreeBSDCommandString/urunit_init,_9pfs_rootfs_with_one_volume,_config_drive_after_it\n=== PAUSE TestFreeBSDCommandString/urunit_init,_9pfs_rootfs_with_one_volume,_config_drive_after_it\n=== RUN   TestFreeBSDCommandString/urunit_init,_gateway_outside_the_subnet_requests_a_default_route\n=== PAUSE TestFreeBSDCommandString/urunit_init,_gateway_outside_the_subnet_requests_a_default_route\n=== RUN   TestFreeBSDCommandString/urunit_init,_gateway_inside_the_subnet\n=== PAUSE TestFreeBSDCommandString/urunit_init,_gateway_inside_the_subnet\n=== RUN   TestFreeBSDCommandString/container_command_as_init_(no_urunit):_no_URUNIT_*_variables\n=== PAUSE TestFreeBSDCommandString/container_command_as_init_(no_urunit):_no_URUNIT_*_variables\n=== CONT  TestFreeBSDCommandString/urunit_init,_ufs_rootfs,_config_drive_right_after_the_rootfs\n=== CONT  TestUnikraftMonitorCli\n=== RUN   TestUnikraftMonitorCli/qemu_takes_everything_from_the_kernel_command_line\n=== PAUSE TestUnikraftMonitorCli/qemu_takes_everything_from_the_kernel_command_line\n=== RUN   TestUnikraftMonitorCli/firecracker_takes_everything_from_the_kernel_command_line\n=== PAUSE TestUnikraftMonitorCli/firecracker_takes_everything_from_the_kernel_command_line\n=== RUN   TestUnikraftMonitorCli/hyperlight_passes_the_command_as_--guest-exec\n=== PAUSE TestUnikraftMonitorCli/hyperlight_passes_the_command_as_--guest-exec\n=== RUN   TestUnikraftMonitorCli/hyperlight_keeps_a_leading_dash_inside_the_command_value\n=== PAUSE TestUnikraftMonitorCli/hyperlight_keeps_a_leading_dash_inside_the_command_value\n=== RUN   TestUnikraftMonitorCli/hyperlight_without_a_command_leaves_the_entrypoint_to_hluk\n=== PAUSE TestUnikraftMonitorCli/hyperlight_without_a_command_leaves_the_entrypoint_to_hluk\n=== RUN   TestUnikraftMonitorCli/hyperlight_forwards_the_environment_as_--env\n=== PAUSE TestUnikraftMonitorCli/hyperlight_forwards_the_environment_as_--env\n=== RUN   TestUnikraftMonitorCli/hyperlight_forwards_the_environment_without_a_command\n=== PAUSE TestUnikraftMonitorCli/hyperlight_forwards_the_environment_without_a_command\n=== CONT  TestLinuxUrunitLongArgs\n=== RUN   TestUnikraftMonitorCli/qemu_never_forwards_the_environment_as_--env\n=== PAUSE TestUnikraftMonitorCli/qemu_never_forwards_the_environment_as_--env\n=== CONT  TestMewzCommandString\n=== RUN   TestMewzCommandString/no_network_configured\n=== PAUSE TestMewzCommandString/no_network_configured\n=== RUN   TestMewzCommandString/with_network_configured\n=== PAUSE TestMewzCommandString/with_network_configured\n=== CONT  TestFreeBSDBuildUrunitConfig\n=== CONT  TestFreeBSDCommandString/urunit_init,_9pfs_rootfs,_config_drive_as_vtbd0_(no_volumes)\n=== CONT  TestFreeBSDCommandString/urunit_init,_ext2fs_rootfs_with_one_volume\n=== CONT  TestFreeBSDMonitorCli\n=== CONT  TestFreeBSDMonitorBlockCli\n--- PASS: TestLinuxUrunitLongArgs (0.00s)\n--- PASS: TestFreeBSDBuildUrunitConfig (0.00s)\n--- PASS: TestFreeBSDMonitorCli (0.00s)\n--- PASS: TestFreeBSDMonitorBlockCli (0.00s)\n=== CONT  TestFreeBSDCommandString/urunit_init,_9\n\n[truncated at 50KB — see full log at: https://api.github.com/repos/urunc-dev/urunc/actions/jobs/153588060506/logs]"
-            }
-          ],
-          "run_attempt": 1
         }
       ]
     },
@@ -5417,29 +5113,107 @@
       "total_runs": 20,
       "failed_runs": 0,
       "failure_rate": 0,
-      "avg_duration_secs": 70.45,
+      "avg_duration_secs": 59.6,
       "weather_history": [
-        "action_required",
-        "success",
-        "success",
         "success",
         "action_required",
         "action_required",
-        "action_required"
+        "action_required",
+        "action_required",
+        "success",
+        "success"
       ],
       "last_run": {
-        "id": 50373102572,
+        "id": 50698288051,
         "name": "CodeQL",
         "status": "completed",
-        "conclusion": "action_required",
-        "run_number": 2488,
-        "created_at": "2026-12-18T19:36:18Z",
-        "updated_at": "2026-12-18T19:36:18Z",
-        "run_started_at": "2026-12-18T19:36:18Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50373102572",
+        "conclusion": "success",
+        "run_number": 2491,
+        "created_at": "2026-12-21T00:03:18Z",
+        "updated_at": "2026-12-21T00:04:50Z",
+        "run_started_at": "2026-12-21T00:03:18Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051",
+        "jobs": [
+          {
+            "name": "Analyze (python)",
+            "conclusion": "success",
+            "duration_sec": 51,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057006"
+          },
+          {
+            "name": "Analyze (go)",
+            "conclusion": "success",
+            "duration_sec": 88,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057247"
+          }
+        ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50698288051,
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 2491,
+          "created_at": "2026-12-21T00:03:18Z",
+          "updated_at": "2026-12-21T00:04:50Z",
+          "run_started_at": "2026-12-21T00:03:18Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051",
+          "jobs": [
+            {
+              "name": "Analyze (python)",
+              "conclusion": "success",
+              "duration_sec": 51,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057006"
+            },
+            {
+              "name": "Analyze (go)",
+              "conclusion": "success",
+              "duration_sec": 88,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057247"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50689073121,
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 2490,
+          "created_at": "2026-12-20T22:32:31Z",
+          "updated_at": "2026-12-20T22:34:30Z",
+          "run_started_at": "2026-12-20T22:32:31Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073121",
+          "jobs": [
+            {
+              "name": "Analyze (go)",
+              "conclusion": "success",
+              "duration_sec": 115,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073121/job/156411832436"
+            },
+            {
+              "name": "Analyze (python)",
+              "conclusion": "success",
+              "duration_sec": 51,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073121/job/156411832703"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50603878602,
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "action_required",
+          "run_number": 2489,
+          "created_at": "2026-12-20T08:49:03Z",
+          "updated_at": "2026-12-20T08:49:03Z",
+          "run_started_at": "2026-12-20T08:49:03Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50603878602",
+          "run_attempt": 1
+        },
         {
           "id": 50373102572,
           "name": "CodeQL",
@@ -5741,84 +5515,6 @@
             }
           ],
           "run_attempt": 1
-        },
-        {
-          "id": 50105102891,
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 2471,
-          "created_at": "2026-12-17T16:46:08Z",
-          "updated_at": "2026-12-17T16:49:09Z",
-          "run_started_at": "2026-12-17T16:46:08Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102891",
-          "jobs": [
-            {
-              "name": "Analyze (go)",
-              "conclusion": "success",
-              "duration_sec": 175,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102891/job/154486768236"
-            },
-            {
-              "name": "Analyze (python)",
-              "conclusion": "success",
-              "duration_sec": 58,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102891/job/154486768883"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 49844855925,
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 2470,
-          "created_at": "2026-12-16T16:21:17Z",
-          "updated_at": "2026-12-16T16:23:15Z",
-          "run_started_at": "2026-12-16T16:21:17Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844855925",
-          "jobs": [
-            {
-              "name": "Analyze (python)",
-              "conclusion": "success",
-              "duration_sec": 53,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844855925/job/153587936709"
-            },
-            {
-              "name": "Analyze (go)",
-              "conclusion": "success",
-              "duration_sec": 115,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844855925/job/153587937338"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 49844835424,
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 2469,
-          "created_at": "2026-12-16T16:21:11Z",
-          "updated_at": "2026-12-16T16:23:20Z",
-          "run_started_at": "2026-12-16T16:21:11Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835424",
-          "jobs": [
-            {
-              "name": "Analyze (python)",
-              "conclusion": "success",
-              "duration_sec": 66,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835424/job/153587862196"
-            },
-            {
-              "name": "Analyze (go)",
-              "conclusion": "success",
-              "duration_sec": 124,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49844835424/job/153587862817"
-            }
-          ],
-          "run_attempt": 1
         }
       ]
     },
@@ -5830,29 +5526,69 @@
       "total_runs": 20,
       "failed_runs": 0,
       "failure_rate": 0,
-      "avg_duration_secs": 8.3,
+      "avg_duration_secs": 9.1,
       "weather_history": [
         "success",
-        "action_required",
-        "success",
         "success",
         "action_required",
         "action_required",
-        "action_required"
+        "action_required",
+        "action_required",
+        "success"
       ],
       "last_run": {
-        "id": 50373102638,
+        "id": 50689073087,
         "name": "Dependency Review",
         "status": "completed",
-        "conclusion": "action_required",
-        "run_number": 2113,
-        "created_at": "2026-12-18T19:36:18Z",
-        "updated_at": "2026-12-18T19:36:18Z",
-        "run_started_at": "2026-12-18T19:36:18Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50373102638",
+        "conclusion": "success",
+        "run_number": 2115,
+        "created_at": "2026-12-20T22:32:31Z",
+        "updated_at": "2026-12-20T22:32:47Z",
+        "run_started_at": "2026-12-20T22:32:31Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073087",
+        "jobs": [
+          {
+            "name": "dependency-review",
+            "conclusion": "success",
+            "duration_sec": 12,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073087/job/156411832259"
+          }
+        ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50689073087,
+          "name": "Dependency Review",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 2115,
+          "created_at": "2026-12-20T22:32:31Z",
+          "updated_at": "2026-12-20T22:32:47Z",
+          "run_started_at": "2026-12-20T22:32:31Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073087",
+          "jobs": [
+            {
+              "name": "dependency-review",
+              "conclusion": "success",
+              "duration_sec": 12,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073087/job/156411832259"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50603878600,
+          "name": "Dependency Review",
+          "status": "completed",
+          "conclusion": "action_required",
+          "run_number": 2114,
+          "created_at": "2026-12-20T08:49:03Z",
+          "updated_at": "2026-12-20T08:49:03Z",
+          "run_started_at": "2026-12-20T08:49:03Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50603878600",
+          "run_attempt": 1
+        },
         {
           "id": 50373102638,
           "name": "Dependency Review",
@@ -6123,30 +5859,6 @@
           "updated_at": "2026-12-16T15:11:59Z",
           "run_started_at": "2026-12-16T15:11:59Z",
           "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49829405704",
-          "run_attempt": 1
-        },
-        {
-          "id": 49644239179,
-          "name": "Dependency Review",
-          "status": "completed",
-          "conclusion": "action_required",
-          "run_number": 2095,
-          "created_at": "2026-12-15T20:50:23Z",
-          "updated_at": "2026-12-15T20:50:23Z",
-          "run_started_at": "2026-12-15T20:50:23Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49644239179",
-          "run_attempt": 1
-        },
-        {
-          "id": 49602172232,
-          "name": "Dependency Review",
-          "status": "completed",
-          "conclusion": "action_required",
-          "run_number": 2094,
-          "created_at": "2026-12-15T17:25:39Z",
-          "updated_at": "2026-12-15T17:25:39Z",
-          "run_started_at": "2026-12-15T17:25:39Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49602172232",
           "run_attempt": 1
         }
       ]
@@ -6640,37 +6352,117 @@
       "total_runs": 20,
       "failed_runs": 0,
       "failure_rate": 0,
-      "avg_duration_secs": 5.25,
+      "avg_duration_secs": 5.35,
       "weather_history": [
-        "success",
+        "skipped",
         "success",
         "skipped",
         "skipped",
         "skipped",
-        "success",
+        "skipped",
         "skipped"
       ],
       "last_run": {
-        "id": 50337369227,
+        "id": 50689070769,
         "name": "PR Takeover on Label",
         "status": "completed",
         "conclusion": "skipped",
-        "run_number": 1164,
-        "created_at": "2026-12-18T16:23:28Z",
-        "updated_at": "2026-12-18T16:23:29Z",
-        "run_started_at": "2026-12-18T16:23:28Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50337369227",
+        "run_number": 1168,
+        "created_at": "2026-12-20T22:32:30Z",
+        "updated_at": "2026-12-20T22:32:38Z",
+        "run_started_at": "2026-12-20T22:32:30Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689070769",
         "jobs": [
           {
             "name": "pr-takeover",
             "conclusion": "skipped",
             "duration_sec": 0,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50337369227/job/155280577754"
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689070769/job/156411826989"
           }
         ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50689070769,
+          "name": "PR Takeover on Label",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_number": 1168,
+          "created_at": "2026-12-20T22:32:30Z",
+          "updated_at": "2026-12-20T22:32:38Z",
+          "run_started_at": "2026-12-20T22:32:30Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689070769",
+          "jobs": [
+            {
+              "name": "pr-takeover",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689070769/job/156411826989"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50689069989,
+          "name": "PR Takeover on Label",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_number": 1167,
+          "created_at": "2026-12-20T22:32:29Z",
+          "updated_at": "2026-12-20T22:32:30Z",
+          "run_started_at": "2026-12-20T22:32:29Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689069989",
+          "jobs": [
+            {
+              "name": "pr-takeover",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689069989/job/156411824390"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50689069434,
+          "name": "PR Takeover on Label",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_number": 1166,
+          "created_at": "2026-12-20T22:32:29Z",
+          "updated_at": "2026-12-20T22:32:30Z",
+          "run_started_at": "2026-12-20T22:32:29Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689069434",
+          "jobs": [
+            {
+              "name": "pr-takeover",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689069434/job/156411866329"
+            }
+          ],
+          "run_attempt": 1
+        },
+        {
+          "id": 50689069203,
+          "name": "PR Takeover on Label",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_number": 1165,
+          "created_at": "2026-12-20T22:32:29Z",
+          "updated_at": "2026-12-20T22:32:40Z",
+          "run_started_at": "2026-12-20T22:32:29Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689069203",
+          "jobs": [
+            {
+              "name": "pr-takeover",
+              "conclusion": "skipped",
+              "duration_sec": 0,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689069203/job/156411821267"
+            }
+          ],
+          "run_attempt": 1
+        },
         {
           "id": 50337369227,
           "name": "PR Takeover on Label",
@@ -6987,86 +6779,6 @@
               "conclusion": "skipped",
               "duration_sec": 0,
               "html_url": "https://github.com/urunc-dev/urunc/actions/runs/49173055082/job/151268103389"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 48590783671,
-          "name": "PR Takeover on Label",
-          "status": "completed",
-          "conclusion": "skipped",
-          "run_number": 1148,
-          "created_at": "2026-12-10T16:17:08Z",
-          "updated_at": "2026-12-10T16:17:16Z",
-          "run_started_at": "2026-12-10T16:17:08Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48590783671",
-          "jobs": [
-            {
-              "name": "pr-takeover",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48590783671/job/149309777867"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 48553121103,
-          "name": "PR Takeover on Label",
-          "status": "completed",
-          "conclusion": "skipped",
-          "run_number": 1147,
-          "created_at": "2026-12-10T13:09:14Z",
-          "updated_at": "2026-12-10T13:09:23Z",
-          "run_started_at": "2026-12-10T13:09:14Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48553121103",
-          "jobs": [
-            {
-              "name": "pr-takeover",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48553121103/job/149175107646"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 48548702720,
-          "name": "PR Takeover on Label",
-          "status": "completed",
-          "conclusion": "skipped",
-          "run_number": 1146,
-          "created_at": "2026-12-10T12:44:19Z",
-          "updated_at": "2026-12-10T12:44:20Z",
-          "run_started_at": "2026-12-10T12:44:19Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48548702720",
-          "jobs": [
-            {
-              "name": "pr-takeover",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48548702720/job/149159698815"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 48335110348,
-          "name": "PR Takeover on Label",
-          "status": "completed",
-          "conclusion": "skipped",
-          "run_number": 1145,
-          "created_at": "2026-12-09T15:20:46Z",
-          "updated_at": "2026-12-09T15:20:47Z",
-          "run_started_at": "2026-12-09T15:20:46Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48335110348",
-          "jobs": [
-            {
-              "name": "pr-takeover",
-              "conclusion": "skipped",
-              "duration_sec": 0,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/48335110348/job/148413868095"
             }
           ],
           "run_attempt": 1
@@ -8634,7 +8346,7 @@
       "total_runs": 20,
       "failed_runs": 0,
       "failure_rate": 0,
-      "avg_duration_secs": 27.2,
+      "avg_duration_secs": 27.05,
       "weather_history": [
         "success",
         "success",
@@ -8645,26 +8357,46 @@
         "success"
       ],
       "last_run": {
-        "id": 50557159177,
+        "id": 50698333318,
         "name": "Automatically close stale PRs",
         "status": "completed",
         "conclusion": "success",
-        "run_number": 651,
-        "created_at": "2026-12-20T00:03:50Z",
-        "updated_at": "2026-12-20T00:04:19Z",
-        "run_started_at": "2026-12-20T00:03:50Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50557159177",
+        "run_number": 652,
+        "created_at": "2026-12-21T00:03:45Z",
+        "updated_at": "2026-12-21T00:04:10Z",
+        "run_started_at": "2026-12-21T00:03:45Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318",
         "jobs": [
           {
             "name": "stale",
             "conclusion": "success",
-            "duration_sec": 26,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50557159177/job/155999058148"
+            "duration_sec": 23,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318/job/156441202505"
           }
         ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50698333318,
+          "name": "Automatically close stale PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 652,
+          "created_at": "2026-12-21T00:03:45Z",
+          "updated_at": "2026-12-21T00:04:10Z",
+          "run_started_at": "2026-12-21T00:03:45Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318",
+          "jobs": [
+            {
+              "name": "stale",
+              "conclusion": "success",
+              "duration_sec": 23,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318/job/156441202505"
+            }
+          ],
+          "run_attempt": 1
+        },
         {
           "id": 50557159177,
           "name": "Automatically close stale PRs",
@@ -9041,26 +8773,6 @@
               "conclusion": "success",
               "duration_sec": 30,
               "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46775604135/job/143100133460"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 46542321297,
-          "name": "Automatically close stale PRs",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 632,
-          "created_at": "2026-12-01T00:05:55Z",
-          "updated_at": "2026-12-01T00:06:23Z",
-          "run_started_at": "2026-12-01T00:05:55Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46542321297",
-          "jobs": [
-            {
-              "name": "stale",
-              "conclusion": "success",
-              "duration_sec": 25,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46542321297/job/142283936163"
             }
           ],
           "run_attempt": 1
